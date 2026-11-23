@@ -1,9 +1,22 @@
-**Aprende resolviendo.**
+![PyGebra. Aprende resolviendo. El símbolo oficial acompaña una gráfica cúbica.](https://raw.githubusercontent.com/Collado-Labs/Algebra-Lineal/develop/docs/capturas/portada/pygebra.svg)
 
-PyGebra es una calculadora educativa que muestra el resultado y los pasos de cada ejercicio. Puedes trabajar con matrices y sistemas de ecuaciones, convertir números, probar métodos numéricos y explorar conjuntos.
+PyGebra es una calculadora educativa para trabajar con matrices, convertir números, explorar métodos numéricos y operar con conjuntos. Puedes ver el resultado y seguir el procedimiento que lleva hasta él.
 
-- **Instala PyGebra en Windows.** Descarga el instalador de la [última versión publicada](https://github.com/Collado-Labs/Algebra-Lineal/releases/latest) y sigue la [guía de instalación](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/instalacion-windows.md#instalar-como-usuario).
-- **Usa el código fuente.** La [guía de ejecución](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/ejecucion.md) explica cómo abrir la interfaz en el navegador local o en el escritorio. Para usar la consola interactiva integrada para v0.20.0, sigue la [guía de terminal de `develop`](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/ejecucion.md#aplicación-de-terminal).
-- **Resuelve tu primer ejercicio.** Elige un problema en [Funcionalidades y ejemplos](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/funcionalidades.md) o sigue el [ejemplo de bisección](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/biseccion.md) para aproximar una raíz y revisar las iteraciones.
+**[Descargar PyGebra para Windows](https://github.com/Collado-Labs/Algebra-Lineal/releases/latest)** · [Ver el índice de documentación](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/README.md)
 
-El [índice de documentación](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/README.md) reúne las guías que se mantienen junto al código.
+## Encuentra tu guía
+
+| Recorrido | Qué encontrarás |
+| --- | --- |
+| **[Usar](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/ejecucion.md)** | Instalación, escritorio, navegador local y consola. |
+| **[Aprender](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/funcionalidades.md)** | Ejercicios, algoritmos y ejemplos para interpretar resultados. |
+| **[Contribuir](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/CONTRIBUTING.md)** | Flujo de trabajo, pruebas y mantenimiento de PyGebra. |
+| **[Historial](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/releases.md)** | Notas de cambios y publicaciones. |
+
+## Inicio rápido
+
+1. **Instala y abre PyGebra.** Sigue la [guía de Windows](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/instalacion-windows.md#instalar-como-usuario) y abre la aplicación desde el menú Inicio.
+2. **Si trabajas desde el código fuente**, usa la guía del [navegador local](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/ejecucion.md#opción-recomendada-interfaz-web-local) o de la [consola interactiva](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/ejecucion.md#aplicación-de-terminal).
+3. **Resuelve un ejercicio.** En [Reducción por filas](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/funcionalidades.md#reducción-por-filas-en-la-interfaz-visual), prueba Gauss-Jordan y abre **Ver procedimiento** para seguir las operaciones.
+
+[![Reducción por filas en PyGebra. Se muestran la clasificación, las soluciones exactas y el control para abrir el procedimiento.](https://raw.githubusercontent.com/Collado-Labs/Algebra-Lineal/develop/docs/capturas/estudio/05-reduccion-resultado-dia.jpg)](https://github.com/Collado-Labs/Algebra-Lineal/blob/develop/docs/funcionalidades.md#reducción-por-filas-en-la-interfaz-visual)
